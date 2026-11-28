@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — Lost in the Wilds</title>
+  <meta name="description" content="Privacy policy for the Android game Lost in the Wilds by MDevSolution.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #101810;
+      --card: #1a2618;
+      --line: rgba(244, 247, 239, 0.16);
+      --text: #f4f7ef;
+      --muted: #c9d4c2;
+      --accent: #b7f0b0;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.55;
+    }
+    header, main, footer {
+      width: min(44rem, calc(100% - 2rem));
+      margin-inline: auto;
+    }
+    header { padding: 1.5rem 0 0.5rem; }
+    .brand {
+      margin: 0;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      font-size: 0.82rem;
+      color: var(--accent);
+    }
+    h1 { margin: 0.35rem 0 0.75rem; font-size: clamp(1.8rem, 4vw, 2.4rem); line-height: 1.15; }
+    .langs { display: flex; gap: 0.5rem; flex-wrap: wrap; }
+    .langs button {
+      font: inherit;
+      color: var(--text);
+      background: transparent;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 0.4rem 0.9rem;
+      cursor: pointer;
+    }
+    .langs button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #142014;
+      border-color: var(--accent);
+    }
+    main {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 1rem;
+      padding: 1.25rem 1.2rem 1.5rem;
+      margin-bottom: 1.5rem;
+    }
+    h2 { font-size: 1.2rem; margin: 1.4rem 0 0.4rem; }
+    p, li { color: var(--muted); }
+    strong { color: var(--text); }
+    a { color: var(--accent); }
+    ul { padding-left: 1.2rem; }
+    footer {
+      padding-bottom: 2rem;
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+    @media (max-width: 640px) {
+      header, main, footer { width: min(44rem, calc(100% - 1.25rem)); }
+      main { padding: 1rem 0.9rem 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <p class="brand">MDevSolution</p>
+    <h1 id="title">Privacy Policy</h1>
+    <div class="langs">
+      <button type="button" id="lang-en" aria-pressed="true">English</button>
+      <button type="button" id="lang-ru" aria-pressed="false">Русский</button>
+    </div>
+  </header>
+
+  <main id="policy-en" lang="en">
+    <p><strong>Lost in the Wilds</strong><br>
+    Effective date: 28 November 2026<br>
+    App package: com.mdevsolution.lostinthewilds<br>
+    Version described: 0.3.0</p>
+    <p>This policy explains how the Android app Lost in the Wilds handles information. The developer is MDevSolution. It describes the current Android release, which was inspected from the app’s release configuration, permissions, libraries, and game code.</p>
+
+    <h2>Information stored on your device</h2>
+    <p>The game does not ask you to create an account. It does not ask for your name, email address, phone number, contacts, photos, precise location, or payment details. MDevSolution does not run a server that receives your saved game.</p>
+    <p>The app stores the following information locally on your device, in the app’s WebView storage:</p>
+    <ul>
+      <li><strong>Settings.</strong> Whether music and sound effects are on, music volume, sound-effect volume, graphics quality, frame-rate preference, on-screen control size, and control opacity.</li>
+      <li><strong>Gameplay checkpoint.</strong> The current map, which is the forest or the underground, Thomas’s position, health, rocks, traps, facing, and bleeding status, story flags, enemy positions and health, and whether items have been collected or opened.</li>
+      <li><strong>Achievements.</strong> Which achievements are unlocked, and the local date and time when each one was unlocked.</li>
+      <li><strong>Demo progress.</strong> Whether the demo ending has been reached.</li>
+      <li><strong>Control hint.</strong> Whether the on-screen control hint has already been shown.</li>
+    </ul>
+    <p>The game reads the screen size and whether you are using touch or a mouse so it can show the matching controls. That information is used in the session on your device and is not uploaded by MDevSolution.</p>
+
+    <h2>Device permissions</h2>
+    <p>The app itself declares the internet permission. The release package also includes these permissions because the packaged Google Mobile Ads libraries add them:</p>
+    <ul>
+      <li>view network state;</li>
+      <li>advertising ID;</li>
+      <li>Android Ad Services advertising ID, attribution, and topics;</li>
+      <li>wake lock;</li>
+      <li>foreground service.</li>
+    </ul>
+    <p>This release does not download game content. The game files are stored in the app. It does not run a player-facing foreground service, and it does not read your contacts, photos, microphone, camera, or location.</p>
+    <p>Android backup is enabled for the app. If backup is turned on for your device, Google may include the app’s local data in the backup for your Google account. That backup is controlled by your Android and Google account settings.</p>
+
+    <h2>Advertising</h2>
+    <p>The Android package includes the Google Mobile Ads SDK and Google’s User Messaging Platform through the existing Capacitor AdMob plugin. The app manifest contains Google’s public sample application ID, not a production AdMob publisher ID.</p>
+    <p>Advertising is turned off in this release. The game does not initialize the Google Mobile Ads SDK, does not request an advertisement, and does not show an advertising consent form. Rewarded and interstitial ads exist in the project, but they do not run while advertising is disabled. Developer tools and test-ad labels are also turned off in this release.</p>
+    <p>MDevSolution does not sell personal information and does not share saved games with advertisers.</p>
+    <p>If a later version enables advertising, this policy will be updated before that version is published. Google may then process an advertising identifier, IP address, and device information under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>, and a consent form may appear where Google’s User Messaging Platform requires one. A rewarded ad, if offered, would be optional.</p>
+
+    <h2>Other services</h2>
+    <p>This Android release does not include Firebase, a custom analytics SDK, crash reporting that sends reports to MDevSolution, or in-app purchases. There is no login.</p>
+    <p>Google Play distributes the app. Your Google Play account is handled by Google, not by this policy.</p>
+    <p>Separate browser packages exist for CrazyGames and Playgama. They are not part of this Android app, and this Android app does not load those portal SDKs.</p>
+
+    <h2>How long information is kept</h2>
+    <p>Local information stays on the device until you remove it.</p>
+    <ul>
+      <li>Starting a new game replaces the gameplay checkpoint. Achievements and settings remain.</li>
+      <li>Uninstalling the app, or clearing its storage in Android settings, deletes the local checkpoint, achievements, settings, demo flag, and control hint.</li>
+      <li>MDevSolution cannot delete this information from a distance, because it is not sent to us.</li>
+      <li>A copy kept by Android backup can be removed in your device backup settings.</li>
+    </ul>
+
+    <h2>Children</h2>
+    <p>Lost in the Wilds is a fantasy game with combat. It is not directed at children under 13, and this release is not offered as a Google Play Designed for Families title. The app has no account where a child can submit a name or contact details. MDevSolution does not knowingly collect personal information from children.</p>
+
+    <h2>Security</h2>
+    <p>Saved information stays inside the app on your device. Protect access to that device. No method of storing information on a device can be guaranteed against every risk, including use of an unlocked device by someone else.</p>
+
+    <h2>Contact</h2>
+    <p>Developer: MDevSolution<br>
+    App: Lost in the Wilds<br>
+    Package: com.mdevsolution.lostinthewilds</p>
+    <p>The app does not contain its own messaging system, and the project does not publish a separate support email. For a privacy question, use the developer email address shown on the Google Play listing for this app. That is the address registered for MDevSolution in Google Play Console.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>This policy will be updated if the app’s data practices change, including before advertising is enabled. The effective date above will change. This page address will stay the same. The updated policy applies to the version of the app available after the change.</p>
+    <p>This page does not use cookies, analytics, or third-party scripts.</p>
+  </main>
+
+  <main id="policy-ru" lang="ru" hidden>
+    <p><strong>Lost in the Wilds</strong><br>
+    Дата вступления в силу: 28 ноября 2026 г.<br>
+    Пакет приложения: com.mdevsolution.lostinthewilds<br>
+    Описанная версия: 0.3.0</p>
+    <p>Эта политика объясняет, как Android-приложение Lost in the Wilds обращается с информацией. Разработчик — MDevSolution. Текст описывает текущую Android-сборку и составлен по её конфигурации выпуска, разрешениям, библиотекам и коду игры.</p>
+
+    <h2>Информация, которая хранится на устройстве</h2>
+    <p>Игра не просит создать учётную запись. Она не запрашивает имя, адрес электронной почты, номер телефона, контакты, фотографии, точное местоположение или платёжные данные. У MDevSolution нет сервера, который получает сохранения игры.</p>
+    <p>Приложение хранит следующие сведения локально на устройстве, в хранилище WebView:</p>
+    <ul>
+      <li><strong>Настройки.</strong> Включены ли музыка и звуковые эффекты, громкость музыки, громкость эффектов, качество графики, предпочтение по частоте кадров, размер экранных кнопок и их прозрачность.</li>
+      <li><strong>Контрольная точка игры.</strong> Текущая карта — лес или подземелье, — положение Томаса, здоровье, камни, ловушки, направление и состояние кровотечения, флаги сюжета, положение и здоровье врагов, а также собраны или открыты ли предметы.</li>
+      <li><strong>Достижения.</strong> Какие достижения открыты и локальные дата и время открытия каждого из них.</li>
+      <li><strong>Прохождение демоверсии.</strong> Достигнута ли концовка демоверсии.</li>
+      <li><strong>Подсказка управления.</strong> Была ли уже показана подсказка по управлению.</li>
+    </ul>
+    <p>Игра определяет размер экрана и то, используется касание или мышь, чтобы показать подходящее управление. Эти сведения нужны только во время сеанса на устройстве, и MDevSolution их не отправляет.</p>
+
+    <h2>Разрешения устройства</h2>
+    <p>Само приложение объявляет разрешение на доступ в интернет. В пакет выпуска также входят следующие разрешения, потому что их добавляют включённые библиотеки Google Mobile Ads:</p>
+    <ul>
+      <li>проверка состояния сети;</li>
+      <li>рекламный идентификатор;</li>
+      <li>рекламный идентификатор, атрибуция и темы Android Ad Services;</li>
+      <li>запрет перехода устройства в сон (wake lock);</li>
+      <li>служба переднего плана.</li>
+    </ul>
+    <p>Эта версия не загружает содержимое игры из сети. Файлы игры находятся в приложении. Она не запускает службу переднего плана для игрока и не читает контакты, фотографии, микрофон, камеру или местоположение.</p>
+    <p>Для приложения разрешено резервное копирование Android. Если резервное копирование включено на устройстве, Google может включить локальные данные приложения в резервную копию аккаунта Google. Этой копией управляют настройки Android и аккаунта Google.</p>
+
+    <h2>Реклама</h2>
+    <p>В Android-пакет входят Google Mobile Ads SDK и User Messaging Platform через уже подключённый плагин Capacitor AdMob. В манифесте указан публичный тестовый идентификатор приложения Google, а не рабочий идентификатор издателя AdMob.</p>
+    <p>В этой версии реклама выключена. Игра не инициализирует Google Mobile Ads SDK, не запрашивает рекламу и не показывает форму согласия на рекламу. Вознаграждённая реклама и межстраничная реклама есть в проекте, но они не работают, пока реклама отключена. Инструменты разработчика и подписи тестовой рекламы в этой версии тоже выключены.</p>
+    <p>MDevSolution не продаёт личную информацию и не передаёт сохранения рекламодателям.</p>
+    <p>Если в будущей версии реклама будет включена, эта политика будет обновлена до публикации такой версии. Тогда Google может обрабатывать рекламный идентификатор, IP-адрес и сведения об устройстве по <a href="https://policies.google.com/privacy">политике конфиденциальности Google</a>, а там, где этого требует User Messaging Platform, может появиться форма согласия. Вознаграждённая реклама, если она будет предложена, останется необязательной.</p>
+
+    <h2>Другие сервисы</h2>
+    <p>В этой Android-версии нет Firebase, отдельной аналитики, отправки отчётов о сбоях разработчику MDevSolution и покупок внутри приложения. Входа в учётную запись нет.</p>
+    <p>Приложение распространяется через Google Play. Аккаунт Google Play обслуживает Google, и эта политика его не регулирует.</p>
+    <p>Отдельные браузерные пакеты существуют для CrazyGames и Playgama. Они не входят в это Android-приложение, и оно не загружает SDK этих площадок.</p>
+
+    <h2>Срок хранения и удаление</h2>
+    <p>Локальные сведения остаются на устройстве, пока вы их не удалите.</p>
+    <ul>
+      <li>Новая игра заменяет контрольную точку. Достижения и настройки сохраняются.</li>
+      <li>Удаление приложения или очистка его хранилища в настройках Android удаляет локальную контрольную точку, достижения, настройки, отметку демоверсии и отметку подсказки.</li>
+      <li>MDevSolution не может удалить эти сведения удалённо, потому что они нам не отправляются.</li>
+      <li>Копию в резервной копии Android можно удалить в настройках резервного копирования устройства.</li>
+    </ul>
+
+    <h2>Дети</h2>
+    <p>Lost in the Wilds — фэнтезийная игра с боями. Она не предназначена для детей младше 13 лет и эта версия не предлагается в программе Google Play «Для всей семьи». В приложении нет учётной записи, через которую ребёнок мог бы отправить имя или контактные данные. MDevSolution сознательно не собирает личную информацию детей.</p>
+
+    <h2>Безопасность</h2>
+    <p>Сохранения остаются внутри приложения на вашем устройстве. Ограничьте доступ к этому устройству. Ни один способ хранения на устройстве нельзя гарантировать от всякого риска, в том числе от использования разблокированного устройства другим человеком.</p>
+
+    <h2>Контакты</h2>
+    <p>Разработчик: MDevSolution<br>
+    Приложение: Lost in the Wilds<br>
+    Пакет: com.mdevsolution.lostinthewilds</p>
+    <p>В приложении нет собственной переписки, и в проекте не опубликован отдельный адрес поддержки. По вопросу конфиденциальности используйте адрес электронной почты разработчика, указанный на странице Google Play для этого приложения. Это адрес, зарегистрированный для MDevSolution в Google Play Console.</p>
+
+    <h2>Изменения политики</h2>
+    <p>Политика будет обновлена, если изменятся способы обработки данных, в том числе до включения рекламы. Дата вступления в силу выше изменится. Адрес этой страницы останется прежним. Обновлённая политика применяется к версии приложения, доступной после изменения.</p>
+    <p>Эта страница не использует cookie, аналитику и сторонние скрипты.</p>
+  </main>
+
+  <footer>
+    <p>Lost in the Wilds · MDevSolution · com.mdevsolution.lostinthewilds</p>
+  </footer>
+  <script>
+    (function () {
+      var en = document.getElementById("policy-en");
+      var ru = document.getElementById("policy-ru");
+      var title = document.getElementById("title");
+      var enBtn = document.getElementById("lang-en");
+      var ruBtn = document.getElementById("lang-ru");
+      function setLang(lang) {
+        var russian = lang === "ru";
+        en.hidden = russian;
+        ru.hidden = !russian;
+        enBtn.setAttribute("aria-pressed", russian ? "false" : "true");
+        ruBtn.setAttribute("aria-pressed", russian ? "true" : "false");
+        document.documentElement.lang = russian ? "ru" : "en";
+        title.textContent = russian ? "Политика конфиденциальности" : "Privacy Policy";
+        document.title = (russian ? "Политика конфиденциальности" : "Privacy Policy") + " — Lost in the Wilds";
+      }
+      enBtn.addEventListener("click", function () { setLang("en"); });
+      ruBtn.addEventListener("click", function () { setLang("ru"); });
+    })();
+  </script>
+</body>
+</html>
